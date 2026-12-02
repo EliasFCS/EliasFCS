@@ -25,3 +25,4 @@ I'm a first-year (B1) Computer Science student at **Colint School**, passionate 
 
 
 [B1 Projects (2026-2027).](https://github.com/stars/EliasFCS/lists/b1-projects-2026-2027)
+&nbsp;*(click to see more)*
