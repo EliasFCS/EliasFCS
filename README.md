@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi there, I'm Elias 👋
 
-<!--
-**EliasFCS/EliasFCS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br />
+<br />
 
-Here are some ideas to get you started:
+I'm a first-year (B1) Computer Science student at **Colint School**, passionate about software development, low-level programming, and web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 **Education:** B1 Student at Colint School
+<br />
+
+- 💻 **Core Stack:** C, JavaScript, HTML5, and CSS3
+<br />
+  
+- 🌱 **Currently Learning:** C++, Rust, Java, and PHP in my spare time
+<br />
+  
+- 🎮 **Goal:** Aspiring video game developer, a dream sparked on my 7th birthday when my parents gifted me a Nintendo 3DS.
+
+<br />
+<br />
+
+### Discover my projects ⬇️
