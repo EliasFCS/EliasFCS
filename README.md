@@ -17,6 +17,11 @@ I'm a first-year (B1) Computer Science student at **Colint School**, passionate 
 - 🎮 **Goal:** Aspiring video game developer, a dream sparked on my 7th birthday when my parents gifted me a Nintendo 3DS.
 
 <br />
-<br />
 
 ### Discover my projects ⬇️
+
+<br />
+<br />
+
+
+[B1 Projects (2026-2027).](https://github.com/stars/EliasFCS/lists/b1-projects-2026-2027)
