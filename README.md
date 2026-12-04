@@ -8,10 +8,10 @@ I'm a first-year (B1) Computer Science student at **Colint School**, passionate 
 - 🎓 **Education:** B1 Student at Colint School
 <br />
 
-- 💻 **Core Stack:** C, JavaScript, HTML5, CSS3, MARKDOWN and SVG (I do my own README.md banners and badges).
+- 💻 **Core Stack:** `HTML5`, `CSS3`, `JavaScript`, `C`, `MARKDOWN` and `SVG`. *(I do my own README.md banners and badges)*
 <br />
   
-- 🌱 **Currently Learning:** C++, Rust, Java, and PHP in my spare time
+- 🌱 **Currently Learning:** `C++`, `Rust`, `Java` and `PHP`. *(in my spare time)*
 <br />
   
 - 🎮 **Goal:** Aspiring video game developer, a dream sparked on my 7th birthday when my parents gifted me a Nintendo 3DS.
