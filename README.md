@@ -8,7 +8,7 @@ I'm a first-year (B1) Computer Science student at **Colint School**, passionate 
 - 🎓 **Education:** B1 Student at Colint School
 <br />
 
-- 💻 **Core Stack:** C, JavaScript, HTML5, and CSS3
+- 💻 **Core Stack:** C, JavaScript, HTML5, CSS3, MARKDOWN and SVG (I do my own README.md banners and badges).
 <br />
   
 - 🌱 **Currently Learning:** C++, Rust, Java, and PHP in my spare time
