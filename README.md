@@ -5,16 +5,16 @@
 
 I'm a first-year (B1) Computer Science student at **Colint School**, passionate about software development, low-level programming, and web technologies.
 
-- 🎓 **Education:** B1 Student at Colint School
+- 🎓 <u>**Education:**</u>&nbsp;&nbsp; B1 Student at Colint School
 <br />
 
-- 💻 **Core Stack:** `HTML5`, `CSS3`, `JavaScript`, `C`, `MARKDOWN` and `SVG`.&nbsp; *(I do my own README.md banners and badges)*
+- 💻 <u>**Core Stack:**</u>&nbsp;&nbsp; `HTML5`, `CSS3`, `JavaScript`, `C`, `MARKDOWN` and `SVG`.&nbsp; *(I do my own README.md banners and badges)*
 <br />
   
-- 🌱 **Currently Learning:** `C++`, `Rust`, `Java` and `PHP`.&nbsp; *(in my spare time)*
+- 🌱 <u>**Currently Learning:**</u>&nbsp;&nbsp; `C++`, `Rust`, `Java` and `PHP`.&nbsp; *(in my spare time)*
 <br />
   
-- 🎮 **Goal:** Aspiring video game developer, a dream sparked on my 7th birthday when my parents gifted me a Nintendo 3DS.
+- 🎮 <u>**Goal:**</u>&nbsp;&nbsp; Aspiring video game developer, a dream sparked on my 7th birthday when my parents gifted me a Nintendo 3DS.
 
 <br />
 
