@@ -13,7 +13,7 @@ Aspiring video game developer, a dream sparked on my 7th birthday when my parent
 
 <br />
 
-| Web | High-Level | Low-Level |
+| Frontend | High-Level | Low-Level |
 | :---: | :---: | :---: |
 | <img src="./Assets/HTML.png" alt="HTML" width="65"> | <img src="./Assets/JavaScript.png" alt="JavaScript" width="60"> | <img src="./Assets/C.png" alt="C" width="60"> |
 | <img src="./Assets/CSS.png" alt="CSS" width="50"> | <img src="./Assets/Java.png" alt="Java" width="60"> | <img src="./Assets/C++.png" alt="C++" width="60"> |
