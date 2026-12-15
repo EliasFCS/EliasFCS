@@ -26,7 +26,7 @@ Aspiring video game developer, a dream sparked on my 7th birthday when my parent
 <br />
 <br />
   
-- 🌱 **Currently Learning:**&nbsp;&nbsp; `C#`, `Rust`, `Lua`, `Luau`, `PHP` and `Python`.
+- 🌱 **Currently Learning:**&nbsp;&nbsp; `C#`, `Rust`, `Lua`, `Luau`, Ruby, `PHP` and `Python`.
 <br />
 <br />
 
