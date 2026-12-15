@@ -3,6 +3,7 @@
 <br />
 
 I'm a first-year (B1) Computer Science student at **Colint School**, passionate about software development, low-level programming, and web technologies.
+Aspiring video game developer, a dream sparked on my 7th birthday when my parents gifted me a Nintendo 3DS.
 
 <br />
 <br />
@@ -25,9 +26,6 @@ I'm a first-year (B1) Computer Science student at **Colint School**, passionate 
   
 - 🌱 <u>**Currently Learning:**</u>&nbsp;&nbsp; `C#`, `Rust`, `Lua`, `Luau`, `PHP` and `Python`.&nbsp; *(in my spare time)*
 <br />
-  
-- 🎮 <u>**Goal:**</u>&nbsp;&nbsp; Aspiring video game developer, a dream sparked on my 7th birthday when my parents gifted me a Nintendo 3DS.
-
 <br />
 
 ### Discover my projects ⬇️
