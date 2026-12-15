@@ -1,4 +1,4 @@
-## Hi there, I'm Elias 👋
+# Hi there, I'm Elias 👋
 
 <br />
 
@@ -8,7 +8,7 @@ I'm a first-year (B1) Computer Science student at **Colint School**, passionate 
 <br />
 
 
-### 💻 **Core Stack:**
+## {💻}\ **Core Stack:**
 
 <br />
 
