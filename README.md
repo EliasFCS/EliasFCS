@@ -22,7 +22,6 @@ I'm a first-year (B1) Computer Science student at **Colint School**, passionate 
 <br />
 <br />
 <br />
-<br />
   
 - 🌱 <u>**Currently Learning:**</u>&nbsp;&nbsp; `C#`, `Rust`, `Lua`, `Luau`, `PHP` and `Python`.&nbsp; *(in my spare time)*
 <br />
