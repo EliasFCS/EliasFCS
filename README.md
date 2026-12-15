@@ -19,7 +19,8 @@ I'm a first-year (B1) Computer Science student at **Colint School**, passionate 
 | <img src="./Assets/SVG.png" alt="SVG" width="55"> | | |
 | <img src="./Assets/MARKDOWN.png" alt="MARKDOWN" width="55"> | | |
 
-
+<br />
+<br />
 <br />
 <br />
   
