@@ -16,18 +16,19 @@ Aspiring video game developer, a dream sparked on my 7th birthday when my parent
 
 | Web & Docs | Script & Software | System & Core |
 | :---: | :---: | :---: |
-| <img src="./Assets/HTML.png" alt="HTML" width="70"><br>*"HTML"* | <img src="./Assets/Java.png" alt="Java" width="60"><br>*"Java"* | <img src="./Assets/C.png" alt="C" width="60"><br>*"C"* | 
-| <img src="./Assets/CSS.png" alt="CSS" width="50"><br>*"CSS"* | <img src="./Assets/Lua.png" alt="Lua" width="60"><br>*"Lua"* | <img src="./Assets/C++.png" alt="C++" width="60"><br>*"C++"* | 
-| <img src="./Assets/JavaScript.png" alt="JavaScript" width="50"><br>*"JavaScript"* | | <img src="./Assets/Rust.png" alt="Rust" width="55"><br>*"Rust"* |
-| <img src="./Assets/SVG.png" alt="SVG" width="55"><br>*"SVG"* |  <img src="./Assets/Ruby.png" alt="Ruby" width="55"><br>*"Ruby"* | |
-| <img src="./Assets/Markdown.png" alt="Markdown" width="55"><br>*"Markdown"* | | |
+| <img src="./Assets/HTML.png" alt="HTML" width="70"><br>*"HTML"* | <img src="./Assets/Csharp.png" alt="C#" width="60"><br>*"C#"* | <img src="./Assets/C.png" alt="C" width="60"><br>*"C"* | 
+| <img src="./Assets/CSS.png" alt="CSS" width="50"><br>*"CSS"* | <img src="./Assets/Java.png" alt="Java" width="60"><br>*"Java"* | <img src="./Assets/Cplus.png" alt="C++" width="60"><br>*"C++"* | 
+| <img src="./Assets/JavaScript.png" alt="JavaScript" width="50"><br>*"JavaScript"* | <img src="./Assets/Lua.png" alt="Lua" width="60"><br>*"Lua"* | <img src="./Assets/Rust.png" alt="Rust" width="55"><br>*"Rust"* |
+| | | |
+| <img src="./Assets/SVG.png" alt="SVG" width="55"><br>*"SVG"* | <img src="./Assets/Ruby.png" alt="Ruby" width="55"><br>*"Ruby"* | |
+| <img src="./Assets/Markdown.png" alt="Markdown" width="55"><br>*"Markdown"* | |
 
 
 <br />
 <br />
 <br />
   
-- 🌱 **Currently Learning:**&nbsp;&nbsp; `C#`, `Luau`, `Ruby`, `Elixir`, `PHP`, Arduino and `Python`.
+- 🌱 **Currently Learning:**&nbsp;&nbsp; `Luau`, `Elixir`, `PHP`, `Arduino` and `Python`.
 <br />
 <br />
 
